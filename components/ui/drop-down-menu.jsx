@@ -20,6 +20,7 @@ const DropDownMenu = ({ data, onSelect, placeholder, enabled }) => {
   return (
 
     enabled ? (
+      //creates the initial box prompting you to select something and showcasing what you selected
     <View style={styles.container}>
       <TouchableOpacity style={styles.button} onPress={toggleModal}>
         <Text style={styles.buttonText}>
@@ -30,6 +31,8 @@ const DropDownMenu = ({ data, onSelect, placeholder, enabled }) => {
       <Modal visible={isModalVisible} transparent animationType="slide">
         <View style={styles.modalBackground}>
           <View style={styles.modalContent}>
+
+            {/*creates the list inside the modal showing the names of the objects taken from the data */}
             <FlatList
               data={data}
               keyExtractor={(item) => item.id.toString()}

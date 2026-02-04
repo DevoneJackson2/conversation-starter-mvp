@@ -4,13 +4,15 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
 
 ## Get started
 
-1. Install dependencies
+1. Install Node.js
+
+2. Install dependencies
 
    ```bash
    npm install
    ```
 
-2. Start the app
+3. Start the app
 
    ```bash
    npx expo start
@@ -23,29 +25,20 @@ In the output, you'll find options to open the app in a
 - [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
 - [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
-## Get a fresh project
+## Things to Improve
 
-When you're ready, run:
+One thing I would improve if I had more time is the UI layout. 
+I feel that there may be a better way to ask for confirmation from the user, such as a confirmation menu.
+Secondly, I would look more into styling the button so that not only does it not stretch across the screen, but it would also disappear along with the dropdowns.
 
-```bash
-npm run reset-project
-```
+Of course, aside from general UI fixes, I would also aim to make the dialogue system properly functional.
+The specifics of making it work seem difficult, but I believe that with more time, I could solve this issue.
+Perhaps it might involve using a FlatList and TextInput.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Technical Decisions I Am Proud of
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+I am proud of my decision to use a modal for the drop down menu. 
+Initially, I planned on using a generic drop down menu that would show a list dropping down from the menu head. 
+However, this would come with the issue of shifting other UI elements present. Separating it into its own modal view was the better decision.
 # conversation-starter-mvp
